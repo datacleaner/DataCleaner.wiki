@@ -2,7 +2,9 @@ This page is to aggregate experiences from developing "DataCleaner on Spark". Us
 
 ## General setup
 
-TODO: Explain how we use vagrant VMs etc.
+For functional testing of DataCleaner on Hadoop we usually use a VirtualBox image provisioned by Vagrant. Our vagrant build is available in the repo https://github.com/datacleaner/vagrant-vms
+
+We usually use the image called 'bigdatavm'.
 
 ## Typical issues
 
